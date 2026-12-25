@@ -1,18 +1,9 @@
-# The Sunday House — homestay website
+# THE UDUPI HOMESTAY website
 
-A responsive, frontend-only homestay landing page made with the room photos supplied for this project.
+Static website source. Open `index.html` in a browser. Keep the `images` folder next to the HTML, CSS and JavaScript files.
 
-## Open it
+The page includes property information, facilities, the homestay photo gallery, Udupi attractions linked to Google Maps, contact details, a location map and basic search metadata. Attraction photos and the homestay gallery photos were retrieved from the public website `udupihomestay.in` after the original local copy was unavailable.
 
-Open `index.html` in a browser. No package install or build step is needed. The gallery photos are included under `images/`.
+Files: `index.html`, `styles.css`, `script.js`, `robots.txt`, `sitemap.xml`, and `images/`.
 
-## Customize it
-
-- Change the homestay name and page copy in `index.html`.
-- Replace the bundled gallery images in `images/` and update their paths and alt text in `index.html`.
-- Update the inquiry email and phone links in the contact section near the bottom of `index.html`.
-- Adjust colors, layout, typography, and mobile breakpoints in `styles.css`.
-
-The property location, rates, guest count, and contact details were not supplied, so the page does not present unverified booking facts.
-
-Property contact details and attraction distances were added from the supplied property information and its current website.
+Motion includes scroll reveal, staggered facility and destination entrances, a small 3D photo response, hover depth, and a reading progress line. It respects reduced-motion preferences.
