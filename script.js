@@ -118,6 +118,7 @@ if(shore&&hero){
   window.addEventListener('pointermove',event=>{scene.targetX=event.clientX/Math.max(1,window.innerWidth);scene.targetY=event.clientY/Math.max(1,window.innerHeight)},{passive:true});
   window.addEventListener('blur',()=>{scene.targetX=.5;scene.targetY=.5},{passive:true});
   window.addEventListener('resize',sizeShore,{passive:true});
+  sizeShore();
   let frame;
   function animateShore(time){scene.pointerX+=(scene.targetX-scene.pointerX)*.045;scene.pointerY+=(scene.targetY-scene.pointerY)*.045;paintShore(time);frame=requestAnimationFrame(animateShore)}
   if(!reduceMotion){frame=requestAnimationFrame(animateShore)}
