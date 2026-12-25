@@ -32,3 +32,5 @@ body>main,body>footer{position:relative;z-index:1}
 .explore{background:#f1f8f6aa}
 .contact{background:linear-gradient(120deg,#075b68e8,#176a70d9)}
 .facility-grid article{background:#f7fbf9e8}
+.whatsapp-links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.whatsapp-links .button.light{margin:0}
